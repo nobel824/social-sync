@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Sync | Cross-Poster</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <div class="background-mesh"></div>
+
+    <div class="container">
+        <header class="app-header">
+            <div class="logo">
+                <ion-icon name="sync-outline"></ion-icon>
+                <span>Social Sync</span>
+            </div>
+            <div class="status-indicator">
+                <span class="dot"></span> Ready
+            </div>
+        </header>
+
+        <main class="composer-card">
+            <div class="composer-header">
+                <h2>新規投稿</h2>
+                <div class="platform-toggles">
+                    <label class="toggle-btn active" data-platform="x">
+                        <ion-icon name="logo-twitter"></ion-icon> X (Twitter)
+                        <input type="checkbox" id="check-x" checked hidden>
+                    </label>
+                    <label class="toggle-btn active" data-platform="threads">
+                        <ion-icon name="at-outline"></ion-icon> Threads
+                        <input type="checkbox" id="check-threads" checked hidden>
+                    </label>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <textarea id="post-text" placeholder="今なにしてる？..." autofocus></textarea>
+                <div class="utils-bar">
+                    <button class="icon-btn" title="画像を追加 (現在はプレビューのみ)">
+                        <ion-icon name="image-outline"></ion-icon>
+                    </button>
+                    <button class="icon-btn" title="ハッシュタグ">
+                        <ion-icon name="pricetag-outline"></ion-icon>
+                    </button>
+                </div>
+            </div>
+
+            <div class="composer-footer">
+                <div class="char-count">
+                    <span id="char-current">0</span> / <span id="char-limit">280</span>
+                </div>
+                <button id="post-btn" class="post-btn">
+                    <ion-icon name="paper-plane-outline"></ion-icon> 一括投稿
+                </button>
+            </div>
+        </main>
+
+        <footer class="app-info">
+            <p>※ 「一括投稿」を押すと、各プラットフォームの投稿画面が別ウィンドウで開きます。</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
